@@ -64,3 +64,7 @@ python3 pipeline/verify_ui.py 8903
 The browser check writes `data/verify.png`. Hosted CI runs the offline and syntax checks; run Playwright locally as well.
 Use a disposable copy for pipeline verification so the committed snapshot stays intact.
 See [the test audit](docs/audits/2026-10-28/README.md) for retirement proof and actual checks.
+
+## Homepage artwork · Chart bars
+
+The green bars echo the heading and leave room for the search tools. They also serve as the browser icon. The decorative file `rank.webp` is rendered offline in C++ and served as a transparent WebP.
