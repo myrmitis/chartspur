@@ -63,9 +63,9 @@ button:active, a.btn:active { transform: translateY(1px); }
   tr[data-id] td, button, a.btn { transition: none; }
 }
 
-.rank-study { float: right; width: min(21vw, 165px); height: auto; margin: 0 4% 0 1.5rem; }
+.rank-study { float: right; width: min(23vw, 203px); height: auto; margin: 0 4% 0 1.5rem; }
 .hero .toolbar { clear: both; }
 @media (max-width: 680px) {
   .hero .badge { max-width: 74%; }
-  .rank-study { width: 16vw; margin: 1rem 0 0 .5rem; }
+  .rank-study { width: 28vw; margin: 0 0 0 .5rem; }
 }

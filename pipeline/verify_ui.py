@@ -13,6 +13,7 @@ with sync_playwright() as p:
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto(f"http://127.0.0.1:{port}/", wait_until="networkidle")
     assert page.locator(".rank-study").evaluate("img => img.naturalWidth > 0 && img.alt === ''")
+    assert page.locator('canvas[data-kinetic="chartspur"]').is_visible()
     rows = page.locator("tr[data-id]").count()
     status = page.locator("#status").inner_text()
     assert rows >= 100, f"expected pipeline rows, got {rows}"
