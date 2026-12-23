@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22 19:51 UTC",
-  "latest_ts": 1797969103,
-  "latest_iso": "2026-12-22 19:51 UTC",
-  "comparison_ts": 1797331331,
-  "comparison_iso": "2026-12-15 10:42 UTC",
-  "comparison_age_days": 7.4,
-  "snapshot_count": 92,
+  "generated_at": "2026-12-23 19:30 UTC",
+  "latest_ts": 1798054235,
+  "latest_iso": "2026-12-23 19:30 UTC",
+  "comparison_ts": 1797402347,
+  "comparison_iso": "2026-12-16 06:25 UTC",
+  "comparison_age_days": 7.5,
+  "snapshot_count": 93,
   "price_usd": 19,
   "checkout_open": true,
   "payment_link": "https://buy.stripe.com/dRm8wOeSCcpA17d9qFeME03",
@@ -13,35 +13,27 @@
   "catalog": [
     {
       "genre": "Games",
-      "apps": 45,
+      "apps": 49,
       "top_free": 0,
-      "top_grossing": 11,
-      "top_paid": 34,
+      "top_grossing": 13,
+      "top_paid": 36,
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Games"
     },
     {
       "genre": "Entertainment",
-      "apps": 19,
-      "top_free": 10,
+      "apps": 20,
+      "top_free": 12,
       "top_grossing": 10,
       "top_paid": 1,
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Entertainment"
     },
     {
       "genre": "Productivity",
-      "apps": 11,
+      "apps": 10,
       "top_free": 8,
       "top_grossing": 5,
-      "top_paid": 2,
+      "top_paid": 1,
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Productivity"
-    },
-    {
-      "genre": "Photo & Video",
-      "apps": 10,
-      "top_free": 4,
-      "top_grossing": 7,
-      "top_paid": 3,
-      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Photo%20%26%20Video"
     },
     {
       "genre": "Shopping",
@@ -50,6 +42,14 @@
       "top_grossing": 0,
       "top_paid": 0,
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Shopping"
+    },
+    {
+      "genre": "Photo & Video",
+      "apps": 9,
+      "top_free": 3,
+      "top_grossing": 7,
+      "top_paid": 2,
+      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Photo%20%26%20Video"
     },
     {
       "genre": "Music",
@@ -70,7 +70,7 @@
     {
       "genre": "Utilities",
       "apps": 5,
-      "top_free": 3,
+      "top_free": 4,
       "top_grossing": 1,
       "top_paid": 1,
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Utilities"
@@ -92,14 +92,6 @@
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Finance"
     },
     {
-      "genre": "Lifestyle",
-      "apps": 3,
-      "top_free": 1,
-      "top_grossing": 2,
-      "top_paid": 0,
-      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Lifestyle"
-    },
-    {
       "genre": "Education",
       "apps": 2,
       "top_free": 0,
@@ -108,12 +100,12 @@
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Education"
     },
     {
-      "genre": "Navigation",
+      "genre": "Lifestyle",
       "apps": 2,
-      "top_free": 1,
-      "top_grossing": 1,
+      "top_free": 0,
+      "top_grossing": 2,
       "top_paid": 0,
-      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Navigation"
+      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Lifestyle"
     },
     {
       "genre": "News",
@@ -148,33 +140,25 @@
       "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Graphics%20%26%20Design"
     },
     {
-      "genre": "Health & Fitness",
-      "apps": 1,
-      "top_free": 0,
-      "top_grossing": 0,
-      "top_paid": 1,
-      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Health%20%26%20Fitness"
-    },
-    {
-      "genre": "Sports",
-      "apps": 1,
-      "top_free": 0,
-      "top_grossing": 1,
-      "top_paid": 0,
-      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Sports"
-    },
-    {
-      "genre": "Travel",
+      "genre": "Navigation",
       "apps": 1,
       "top_free": 1,
       "top_grossing": 0,
       "top_paid": 0,
-      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Travel"
+      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Navigation"
+    },
+    {
+      "genre": "Weather",
+      "apps": 1,
+      "top_free": 0,
+      "top_grossing": 0,
+      "top_paid": 1,
+      "request_url": "https://github.com/myrmitis/chartspur/issues/new?template=genre-brief.yml&title=Genre%20brief%20request%3A%20Weather"
     }
   ],
   "brief": {
     "genre": "Games",
-    "apps": 45,
+    "apps": 49,
     "thin": false,
     "charts": [
       {
@@ -193,12 +177,22 @@
       {
         "id": "topgrossingapplications",
         "label": "Top Grossing",
-        "current_count": 11,
+        "current_count": 13,
         "entered": [
+          {
+            "name": "DRAGON BALL LEGENDS",
+            "seller": "Bandai Namco Entertainment Inc.",
+            "rank": 40
+          },
           {
             "name": "Marvel Contest of Champions",
             "seller": "Kabam Games, Inc.",
-            "rank": 38
+            "rank": 42
+          },
+          {
+            "name": "Pok\u00e9mon GO",
+            "seller": "Scopely Explore, Inc.",
+            "rank": 46
           }
         ],
         "entered_more": 0,
@@ -206,209 +200,219 @@
           {
             "name": "Last War:Survival",
             "seller": "FUNFLY PTE. LTD.",
-            "rank": 37
-          },
-          {
-            "name": "Township",
-            "seller": "PLR Worldwide Sales Limited",
-            "rank": 42
-          },
-          {
-            "name": "Evony",
-            "seller": "TOP GAMES INC.",
-            "rank": 47
-          },
-          {
-            "name": "Toon Blast",
-            "seller": "Peak Games",
             "rank": 50
           }
         ],
         "left_more": 0,
         "improved": [
           {
-            "name": "Kingshot",
-            "seller": "Century Games Pte. Ltd.",
-            "from_rank": 29,
-            "to_rank": 24,
-            "places": 5
-          },
-          {
             "name": "Whiteout Survival",
             "seller": "Century Games Pte. Ltd.",
-            "from_rank": 30,
-            "to_rank": 26,
-            "places": 4
-          },
-          {
-            "name": "Gardenscapes",
-            "seller": "PLR Worldwide Sales Limited",
-            "from_rank": 49,
-            "to_rank": 46,
-            "places": 3
+            "from_rank": 34,
+            "to_rank": 27,
+            "places": 7
           },
           {
             "name": "MONOPOLY GO!",
             "seller": "Scopely, Inc.",
             "from_rank": 13,
-            "to_rank": 12,
+            "to_rank": 8,
+            "places": 5
+          },
+          {
+            "name": "Kingshot",
+            "seller": "Century Games Pte. Ltd.",
+            "from_rank": 30,
+            "to_rank": 25,
+            "places": 5
+          },
+          {
+            "name": "Gardenscapes",
+            "seller": "PLR Worldwide Sales Limited",
+            "from_rank": 47,
+            "to_rank": 45,
+            "places": 2
+          },
+          {
+            "name": "Roblox",
+            "seller": "Roblox Corporation",
+            "from_rank": 11,
+            "to_rank": 10,
             "places": 1
           }
         ],
         "declined": [
           {
-            "name": "Free Fire: Winterlands",
-            "seller": "GARENA INTERNATIONAL I PRIVATE LIMITED",
-            "from_rank": 39,
-            "to_rank": 50,
-            "places": 11
-          },
-          {
-            "name": "Gossip Harbor\u00ae: Merge & Story",
-            "seller": "Microfun Limited",
+            "name": "Royal Match",
+            "seller": "Dream Games Dijital Teknolojiler A.S.",
             "from_rank": 10,
-            "to_rank": 20,
-            "places": 10
-          },
-          {
-            "name": "Candy Crush Saga",
-            "seller": "King.com Limited",
-            "from_rank": 16,
-            "to_rank": 25,
-            "places": 9
+            "to_rank": 18,
+            "places": 8
           },
           {
             "name": "Royal Kingdom",
             "seller": "Dream Games Dijital Teknolojiler A.S.",
-            "from_rank": 26,
-            "to_rank": 35,
-            "places": 9
+            "from_rank": 27,
+            "to_rank": 33,
+            "places": 6
           },
           {
-            "name": "Royal Match",
-            "seller": "Dream Games Dijital Teknolojiler A.S.",
-            "from_rank": 11,
-            "to_rank": 18,
-            "places": 7
+            "name": "Gossip Harbor\u00ae: Merge & Story",
+            "seller": "Microfun Limited",
+            "from_rank": 14,
+            "to_rank": 19,
+            "places": 5
+          },
+          {
+            "name": "Township",
+            "seller": "PLR Worldwide Sales Limited",
+            "from_rank": 45,
+            "to_rank": 49,
+            "places": 4
+          },
+          {
+            "name": "Candy Crush Saga",
+            "seller": "King.com Limited",
+            "from_rank": 23,
+            "to_rank": 24,
+            "places": 1
           }
         ],
-        "unchanged": 1,
+        "unchanged": 0,
         "roster": [
-          {
-            "name": "Roblox",
-            "seller": "Roblox Corporation",
-            "rank": 9,
-            "price": 0,
-            "rating": 4.51091,
-            "rating_count": 21116877,
-            "velocity": 26210.0
-          },
           {
             "name": "MONOPOLY GO!",
             "seller": "Scopely, Inc.",
-            "rank": 12,
+            "rank": 8,
             "price": 0,
             "rating": 4.79732,
-            "rating_count": 3932405,
-            "velocity": 1490.0
+            "rating_count": 3933364,
+            "velocity": 959.0
+          },
+          {
+            "name": "Roblox",
+            "seller": "Roblox Corporation",
+            "rank": 10,
+            "price": 0,
+            "rating": 4.51097,
+            "rating_count": 21134238,
+            "velocity": 17361.0
           },
           {
             "name": "Royal Match",
             "seller": "Dream Games Dijital Teknolojiler A.S.",
             "rank": 18,
             "price": 0,
-            "rating": 4.68968,
-            "rating_count": 3923603,
-            "velocity": 1145.0
+            "rating": 4.68961,
+            "rating_count": 3924590,
+            "velocity": 987.0
           },
           {
             "name": "Gossip Harbor\u00ae: Merge & Story",
             "seller": "Microfun Limited",
-            "rank": 20,
+            "rank": 19,
             "price": 0,
-            "rating": 4.62005,
-            "rating_count": 222075,
-            "velocity": 327.0
-          },
-          {
-            "name": "Kingshot",
-            "seller": "Century Games Pte. Ltd.",
-            "rank": 24,
-            "price": 0,
-            "rating": 4.60674,
-            "rating_count": 244552,
-            "velocity": 270.0
+            "rating": 4.62003,
+            "rating_count": 222291,
+            "velocity": 216.0
           },
           {
             "name": "Candy Crush Saga",
             "seller": "King.com Limited",
-            "rank": 25,
+            "rank": 24,
             "price": 0,
             "rating": 4.70322,
-            "rating_count": 4072858,
-            "velocity": 865.0
+            "rating_count": 4073486,
+            "velocity": 628.0
+          },
+          {
+            "name": "Kingshot",
+            "seller": "Century Games Pte. Ltd.",
+            "rank": 25,
+            "price": 0,
+            "rating": 4.60656,
+            "rating_count": 244749,
+            "velocity": 197.0
           },
           {
             "name": "Whiteout Survival",
             "seller": "Century Games Pte. Ltd.",
-            "rank": 26,
+            "rank": 27,
             "price": 0,
-            "rating": 4.5896,
-            "rating_count": 485698,
-            "velocity": 268.0
+            "rating": 4.58953,
+            "rating_count": 485896,
+            "velocity": 198.0
           },
           {
             "name": "Royal Kingdom",
             "seller": "Dream Games Dijital Teknolojiler A.S.",
-            "rank": 35,
+            "rank": 33,
             "price": 0,
-            "rating": 4.71824,
-            "rating_count": 1197093,
-            "velocity": 1078.0
+            "rating": 4.71833,
+            "rating_count": 1197860,
+            "velocity": 767.0
+          },
+          {
+            "name": "DRAGON BALL LEGENDS",
+            "seller": "Bandai Namco Entertainment Inc.",
+            "rank": 40,
+            "price": 0,
+            "rating": 4.76396,
+            "rating_count": 812764,
+            "velocity": 39.4
           },
           {
             "name": "Marvel Contest of Champions",
             "seller": "Kabam Games, Inc.",
-            "rank": 38,
+            "rank": 42,
             "price": 0,
             "rating": 4.71208,
-            "rating_count": 725179,
-            "velocity": null
+            "rating_count": 725342,
+            "velocity": 163.0
           },
           {
             "name": "Gardenscapes",
             "seller": "PLR Worldwide Sales Limited",
-            "rank": 46,
+            "rank": 45,
             "price": 0,
-            "rating": 4.68792,
-            "rating_count": 1704293,
-            "velocity": 195.0
+            "rating": 4.6879,
+            "rating_count": 1704408,
+            "velocity": 115.0
           },
           {
-            "name": "Free Fire: Winterlands",
-            "seller": "GARENA INTERNATIONAL I PRIVATE LIMITED",
-            "rank": 50,
+            "name": "Pok\u00e9mon GO",
+            "seller": "Scopely Explore, Inc.",
+            "rank": 46,
             "price": 0,
-            "rating": 4.01281,
-            "rating_count": 374741,
-            "velocity": 327.0
+            "rating": 4.00495,
+            "rating_count": 659417,
+            "velocity": 41.6
+          },
+          {
+            "name": "Township",
+            "seller": "PLR Worldwide Sales Limited",
+            "rank": 49,
+            "price": 0,
+            "rating": 4.74946,
+            "rating_count": 2261988,
+            "velocity": 847.6
           }
         ]
       },
       {
         "id": "toppaidapplications",
         "label": "Top Paid",
-        "current_count": 34,
+        "current_count": 36,
         "entered": [
           {
             "name": "Minecraft Dungeons",
             "seller": "Mojang AB",
-            "rank": 8
+            "rank": 9
           },
           {
             "name": "Another Chess Game",
             "seller": "William Furie",
-            "rank": 20
+            "rank": 19
           },
           {
             "name": "ReStory: Chill Repair Shop\u2122",
@@ -418,118 +422,138 @@
           {
             "name": "Where's My Water?",
             "seller": "Disney Electronic Content, Inc.",
-            "rank": 37
+            "rank": 41
+          },
+          {
+            "name": "Root Board Game",
+            "seller": "Dire Wolf Digital LLC",
+            "rank": 43
           },
           {
             "name": "Wingspan: The Board Game",
             "seller": "Monster Couch sp. z o.o.",
-            "rank": 41
+            "rank": 45
           },
           {
-            "name": "Kingdom Rush 5: Alliance TD",
-            "seller": "Ironhide S.A.",
+            "name": "Ticket to Ride\u00ae",
+            "seller": "Marmalade Game Studio Limited",
             "rank": 46
+          },
+          {
+            "name": "Hamburger Hill",
+            "seller": "Wesley William Moses",
+            "rank": 49
+          },
+          {
+            "name": "Taboo",
+            "seller": "Marmalade Game Studio Limited",
+            "rank": 50
           }
         ],
         "entered_more": 0,
         "left": [
           {
-            "name": "Incredibox",
-            "seller": "SO FAR SO GOOD",
-            "rank": 30
+            "name": "After Inc.",
+            "seller": "Ndemic Creations LTD",
+            "rank": 26
           },
           {
             "name": "Grand Theft Auto: Vice City",
             "seller": "Rockstar Games, Inc.",
-            "rank": 42
+            "rank": 44
           },
           {
-            "name": "Bubu Dudu World",
-            "seller": "Andrea Martines",
-            "rank": 47
+            "name": "Star Wars\u2122: KOTOR",
+            "seller": "Aspyr Media (iDP)",
+            "rank": 46
           },
           {
             "name": "Five Nights at Freddy's 2",
             "seller": "CLICKTEAM LLC USA",
-            "rank": 48
+            "rank": 49
+          },
+          {
+            "name": "Catan Classic",
+            "seller": "United Soft Media Verlag GmbH",
+            "rank": 50
           }
         ],
         "left_more": 0,
         "improved": [
           {
-            "name": "HDD Drilling Simulator",
-            "seller": "ADRIAN MANFRED HINZ",
-            "from_rank": 29,
-            "to_rank": 4,
-            "places": 25
-          },
-          {
             "name": "Booster Pack Heroes",
             "seller": "Funday Games ApS",
-            "from_rank": 45,
+            "from_rank": 42,
             "to_rank": 24,
-            "places": 21
+            "places": 18
+          },
+          {
+            "name": "HDD Drilling Simulator",
+            "seller": "ADRIAN MANFRED HINZ",
+            "from_rank": 22,
+            "to_rank": 6,
+            "places": 16
           },
           {
             "name": "Pathogenic: Viral Roguelike",
             "seller": "Slug Disco Studios Limited",
-            "from_rank": 35,
-            "to_rank": 21,
-            "places": 14
+            "from_rank": 38,
+            "to_rank": 25,
+            "places": 13
           },
           {
             "name": "Slay the Spire",
             "seller": "Good Games Group, Inc",
-            "from_rank": 23,
-            "to_rank": 17,
-            "places": 6
+            "from_rank": 24,
+            "to_rank": 16,
+            "places": 8
           },
           {
-            "name": "Earn to Die 2",
-            "seller": "Not Doppler Pty Limited",
-            "from_rank": 39,
-            "to_rank": 33,
-            "places": 6
+            "name": "Kingdom Rush 6: Genesis TD",
+            "seller": "Ironhide S.A.",
+            "from_rank": 23,
+            "to_rank": 20,
+            "places": 3
           }
         ],
         "declined": [
           {
-            "name": "After Inc.",
-            "seller": "Ndemic Creations LTD",
-            "from_rank": 21,
-            "to_rank": 50,
-            "places": 29
+            "name": "Lineman Simulator: Line Crew",
+            "seller": "Cerberus utility technologies LLC",
+            "from_rank": 8,
+            "to_rank": 32,
+            "places": 24
           },
           {
             "name": "Zombies Aren't Real",
             "seller": "Jordan O'Leary",
-            "from_rank": 16,
-            "to_rank": 35,
-            "places": 19
+            "from_rank": 17,
+            "to_rank": 39,
+            "places": 22
           },
           {
             "name": "CloverPit",
             "seller": "Future Friends Games Limited",
             "from_rank": 32,
-            "to_rank": 49,
-            "places": 17
+            "to_rank": 48,
+            "places": 16
           },
           {
-            "name": "Lineman Simulator: Line Crew",
-            "seller": "Cerberus utility technologies LLC",
-            "from_rank": 9,
-            "to_rank": 23,
-            "places": 14
+            "name": "Incredibox",
+            "seller": "SO FAR SO GOOD",
+            "from_rank": 29,
+            "to_rank": 42,
+            "places": 13
           },
           {
-            "name": "Star Wars\u2122: KOTOR",
-            "seller": "Aspyr Media (iDP)",
-            "from_rank": 36,
-            "to_rank": 47,
-            "places": 11
+            "name": "Red's First Flight",
+            "seller": "Rovio Entertainment Oyj",
+            "from_rank": 20,
+            "to_rank": 27,
+            "places": 7
           }
         ],
-        "unchanged": 3,
+        "unchanged": 1,
         "roster": [
           {
             "name": "Minecraft: Play with Friends!",
@@ -537,71 +561,71 @@
             "rank": 1,
             "price": 6.99,
             "rating": 4.50774,
-            "rating_count": 850273,
-            "velocity": 118.0
+            "rating_count": 850333,
+            "velocity": 60.0
           },
           {
             "name": "Heads Up!",
             "seller": "Warner Bros. Entertainment",
             "rank": 2,
             "price": 1.99,
-            "rating": 4.76944,
-            "rating_count": 307470,
-            "velocity": 197.0
-          },
-          {
-            "name": "HDD Drilling Simulator",
-            "seller": "ADRIAN MANFRED HINZ",
-            "rank": 4,
-            "price": 2.99,
-            "rating": 4.59999,
-            "rating_count": 15,
-            "velocity": 3.0
+            "rating": 4.76935,
+            "rating_count": 307607,
+            "velocity": 137.0
           },
           {
             "name": "Balatro",
             "seller": "Playstack Ltd",
-            "rank": 5,
+            "rank": 4,
             "price": 5.99,
-            "rating": 4.95925,
-            "rating_count": 110298,
-            "velocity": 95.0
+            "rating": 4.95927,
+            "rating_count": 110357,
+            "velocity": 59.0
           },
           {
             "name": "Plague Inc.",
             "seller": "Ndemic Creations LTD",
-            "rank": 6,
+            "rank": 5,
             "price": 0.99,
-            "rating": 4.81324,
-            "rating_count": 168854,
-            "velocity": 17.0
+            "rating": 4.81325,
+            "rating_count": 168870,
+            "velocity": 16.0
+          },
+          {
+            "name": "HDD Drilling Simulator",
+            "seller": "ADRIAN MANFRED HINZ",
+            "rank": 6,
+            "price": 2.99,
+            "rating": 4.71429,
+            "rating_count": 21,
+            "velocity": 6.0
           },
           {
             "name": "Bloons TD 6",
             "seller": "Ninja Kiwi Limited",
             "rank": 7,
             "price": 6.99,
-            "rating": 4.86117,
-            "rating_count": 353083,
-            "velocity": 77.0
-          },
-          {
-            "name": "Minecraft Dungeons",
-            "seller": "Mojang AB",
-            "rank": 8,
-            "price": 6.99,
-            "rating": 4.04505,
-            "rating_count": 111,
-            "velocity": 19.0
+            "rating": 4.86118,
+            "rating_count": 353135,
+            "velocity": 52.0
           },
           {
             "name": "Geometry Dash",
             "seller": "RobTop Games AB",
-            "rank": 9,
+            "rank": 8,
             "price": 3.99,
-            "rating": 4.57576,
-            "rating_count": 281329,
-            "velocity": 83.0
+            "rating": 4.57573,
+            "rating_count": 281402,
+            "velocity": 73.0
+          },
+          {
+            "name": "Minecraft Dungeons",
+            "seller": "Mojang AB",
+            "rank": 9,
+            "price": 6.99,
+            "rating": 4.104,
+            "rating_count": 125,
+            "velocity": 14.0
           },
           {
             "name": "Stardew Valley",
@@ -609,79 +633,70 @@
             "rank": 12,
             "price": 4.99,
             "rating": 4.81135,
-            "rating_count": 63810,
-            "velocity": 5.0
+            "rating_count": 63814,
+            "velocity": 4.0
           },
           {
             "name": "MONOPOLY: The Board Game",
             "seller": "Marmalade Game Studio Limited",
             "rank": 14,
             "price": 4.99,
-            "rating": 4.65538,
-            "rating_count": 186482,
-            "velocity": 21.0
-          },
-          {
-            "name": "Slay the Spire",
-            "seller": "Good Games Group, Inc",
-            "rank": 17,
-            "price": 6.99,
-            "rating": 4.25396,
-            "rating_count": 3280,
-            "velocity": 0.0
+            "rating": 4.65536,
+            "rating_count": 186487,
+            "velocity": 5.0
           },
           {
             "name": "Grand Theft Auto: San Andreas",
             "seller": "Rockstar Games, Inc.",
-            "rank": 18,
+            "rank": 15,
             "price": 6.99,
             "rating": 4.6871,
-            "rating_count": 118289,
-            "velocity": 43.0
+            "rating_count": 118316,
+            "velocity": 27.0
           },
           {
-            "name": "Kingdom Rush 6: Genesis TD",
-            "seller": "Ironhide S.A.",
-            "rank": 19,
-            "price": 4.99,
-            "rating": 4.81329,
-            "rating_count": 3642,
-            "velocity": 27.0
+            "name": "Slay the Spire",
+            "seller": "Good Games Group, Inc",
+            "rank": 16,
+            "price": 6.99,
+            "rating": 4.25419,
+            "rating_count": 3281,
+            "velocity": 1.0
           },
           {
             "name": "Another Chess Game",
             "seller": "William Furie",
-            "rank": 20,
+            "rank": 19,
             "price": 2.99,
-            "rating": 4.66667,
-            "rating_count": 12,
-            "velocity": 3.0
+            "rating": 4.69231,
+            "rating_count": 13,
+            "velocity": 1.0
           },
           {
-            "name": "Pathogenic: Viral Roguelike",
-            "seller": "Slug Disco Studios Limited",
-            "rank": 21,
-            "price": 6.99,
-            "rating": 4.89831,
-            "rating_count": 59,
-            "velocity": 10.0
+            "name": "Kingdom Rush 6: Genesis TD",
+            "seller": "Ironhide S.A.",
+            "rank": 20,
+            "price": 4.99,
+            "rating": 4.81414,
+            "rating_count": 3664,
+            "velocity": 22.0
           },
           {
             "name": "Pou",
             "seller": "Zakeh Limited",
-            "rank": 22,
+            "rank": 21,
             "price": 1.99,
             "rating": 4.35709,
             "rating_count": 3929,
-            "velocity": 2.0
+            "velocity": 0.0
           },
           {
-            "name": "Lineman Simulator: Line Crew",
-            "seller": "Cerberus utility technologies LLC",
+            "name": "Papa's Freezeria To Go!",
+            "seller": "Flipline IDS LLC",
             "rank": 23,
-            "price": 5.99,
-            "rating": 4.72222,
-            "rating_count": 18,
+            "price": 0.99,
+            "rating": 4.24449,
+            "rating_count": 3174,
             "velocity": 0.0
           },
           {
@@ -689,36 +704,36 @@
             "seller": "Funday Games ApS",
             "rank": 24,
             "price": 6.99,
-            "rating": 4.94678,
-            "rating_count": 357,
-            "velocity": 8.0
+            "rating": 4.94707,
+            "rating_count": 359,
+            "velocity": 2.0
+          },
+          {
+            "name": "Pathogenic: Viral Roguelike",
+            "seller": "Slug Disco Studios Limited",
+            "rank": 25,
+            "price": 6.99,
+            "rating": 4.91176,
+            "rating_count": 68,
+            "velocity": 9.0
           },
           {
             "name": "ReStory: Chill Repair Shop\u2122",
             "seller": "TINYBUILD LLC",
             "rank": 26,
             "price": 9.99,
-            "rating": 4.15385,
-            "rating_count": 13,
-            "velocity": 13.0
-          },
-          {
-            "name": "Papa's Freezeria To Go!",
-            "seller": "Flipline IDS LLC",
-            "rank": 28,
-            "price": 0.99,
-            "rating": 4.24449,
-            "rating_count": 3174,
-            "velocity": 0.0
+            "rating": 4.67647,
+            "rating_count": 34,
+            "velocity": 21.0
           },
           {
             "name": "Red's First Flight",
             "seller": "Rovio Entertainment Oyj",
-            "rank": 30,
+            "rank": 27,
             "price": 4.99,
-            "rating": 4.76773,
-            "rating_count": 85089,
-            "velocity": 28.0
+            "rating": 4.76783,
+            "rating_count": 85107,
+            "velocity": 18.0
           },
           {
             "name": "Terraria",
@@ -726,116 +741,143 @@
             "rank": 31,
             "price": 4.99,
             "rating": 4.45868,
-            "rating_count": 47791,
-            "velocity": 6.0
+            "rating_count": 47792,
+            "velocity": 1.0
+          },
+          {
+            "name": "Lineman Simulator: Line Crew",
+            "seller": "Cerberus utility technologies LLC",
+            "rank": 32,
+            "price": 5.99,
+            "rating": 4.75,
+            "rating_count": 20,
+            "velocity": 2.0
           },
           {
             "name": "Toastie: grilled cheese game",
             "seller": "Tomasz Szykulski",
-            "rank": 32,
+            "rank": 33,
             "price": 2.99,
-            "rating": 4.87378,
-            "rating_count": 618,
-            "velocity": 9.0
+            "rating": 4.87179,
+            "rating_count": 624,
+            "velocity": 6.0
+          },
+          {
+            "name": "Scritchy Scratchy",
+            "seller": "Funday Games ApS",
+            "rank": 35,
+            "price": 4.19,
+            "rating": 4.89025,
+            "rating_count": 3016,
+            "velocity": 2.0
           },
           {
             "name": "Earn to Die 2",
             "seller": "Not Doppler Pty Limited",
-            "rank": 33,
+            "rank": 36,
             "price": 0.29,
             "rating": 4.65395,
             "rating_count": 5609,
             "velocity": 0.0
           },
           {
-            "name": "Scritchy Scratchy",
-            "seller": "Funday Games ApS",
-            "rank": 34,
-            "price": 4.19,
-            "rating": 4.89018,
-            "rating_count": 3014,
-            "velocity": 11.0
+            "name": "Bloons TD 5",
+            "seller": "Ninja Kiwi Limited",
+            "rank": 37,
+            "price": 2.99,
+            "rating": 4.82178,
+            "rating_count": 98998,
+            "velocity": 5.0
           },
           {
             "name": "Zombies Aren't Real",
             "seller": "Jordan O'Leary",
-            "rank": 35,
+            "rank": 39,
             "price": 4.99,
-            "rating": 4.38462,
-            "rating_count": 52,
-            "velocity": 0.0
+            "rating": 4.39623,
+            "rating_count": 53,
+            "velocity": 1.0
           },
           {
             "name": "Five Nights at Freddy's",
             "seller": "CLICKTEAM LLC USA",
-            "rank": 36,
+            "rank": 40,
             "price": 2.99,
             "rating": 4.6787,
             "rating_count": 23932,
-            "velocity": 3.0
+            "velocity": 0.0
           },
           {
             "name": "Where's My Water?",
             "seller": "Disney Electronic Content, Inc.",
-            "rank": 37,
+            "rank": 41,
             "price": 1.99,
-            "rating": 4.35828,
-            "rating_count": 2819,
-            "velocity": 0.0
+            "rating": 4.35851,
+            "rating_count": 2820,
+            "velocity": 1.0
           },
           {
-            "name": "Bloons TD 5",
-            "seller": "Ninja Kiwi Limited",
-            "rank": 39,
+            "name": "Incredibox",
+            "seller": "SO FAR SO GOOD",
+            "rank": 42,
+            "price": 4.99,
+            "rating": 4.89229,
+            "rating_count": 51752,
+            "velocity": 6.3
+          },
+          {
+            "name": "Root Board Game",
+            "seller": "Dire Wolf Digital LLC",
+            "rank": 43,
             "price": 2.99,
-            "rating": 4.82181,
-            "rating_count": 98993,
-            "velocity": 11.0
+            "rating": 4.87683,
+            "rating_count": 6171,
+            "velocity": null
           },
           {
             "name": "Wingspan: The Board Game",
             "seller": "Monster Couch sp. z o.o.",
-            "rank": 41,
+            "rank": 45,
             "price": 4.99,
-            "rating": 4.8388,
-            "rating_count": 13251,
-            "velocity": 2.0
-          },
-          {
-            "name": "Kingdom Rush 5: Alliance TD",
-            "seller": "Ironhide S.A.",
-            "rank": 46,
-            "price": 0.99,
-            "rating": 4.84154,
-            "rating_count": 14041,
-            "velocity": 2.3
-          },
-          {
-            "name": "Star Wars\u2122: KOTOR",
-            "seller": "Aspyr Media (iDP)",
-            "rank": 47,
-            "price": 3.99,
-            "rating": 4.27254,
-            "rating_count": 6157,
+            "rating": 4.83889,
+            "rating_count": 13252,
             "velocity": 1.0
+          },
+          {
+            "name": "Ticket to Ride\u00ae",
+            "seller": "Marmalade Game Studio Limited",
+            "rank": 46,
+            "price": 4.99,
+            "rating": 4.6139,
+            "rating_count": 12191,
+            "velocity": 7.9
           },
           {
             "name": "CloverPit",
             "seller": "Future Friends Games Limited",
-            "rank": 49,
+            "rank": 48,
             "price": 6.99,
-            "rating": 4.88891,
-            "rating_count": 6661,
-            "velocity": 9.0
+            "rating": 4.88899,
+            "rating_count": 6666,
+            "velocity": 5.0
           },
           {
-            "name": "After Inc.",
-            "seller": "Ndemic Creations LTD",
+            "name": "Hamburger Hill",
+            "seller": "Wesley William Moses",
+            "rank": 49,
+            "price": 4.99,
+            "rating": 4.67924,
+            "rating_count": 53,
+            "velocity": 2.3
+          },
+          {
+            "name": "Taboo",
+            "seller": "Marmalade Game Studio Limited",
             "rank": 50,
             "price": 1.99,
-            "rating": 4.8186,
-            "rating_count": 17013,
-            "velocity": 8.0
+            "rating": 4.87375,
+            "rating_count": 4792,
+            "velocity": 0.0
           }
         ]
       }
